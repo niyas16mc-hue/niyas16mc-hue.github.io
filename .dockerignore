@@ -1,0 +1,5 @@
+README.md
+app.yaml
+deploy-gcp.sh
+.dockerignore
+.git

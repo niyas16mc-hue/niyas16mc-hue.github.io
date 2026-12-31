@@ -1,0 +1,25 @@
+runtime: python312
+service: default
+
+handlers:
+  - url: /assets
+    static_dir: assets
+    secure: always
+    expiration: "30d"
+
+  - url: /styles.css
+    static_files: styles.css
+    upload: styles.css
+    secure: always
+    expiration: "7d"
+
+  - url: /script.js
+    static_files: script.js
+    upload: script.js
+    secure: always
+    expiration: "7d"
+
+  - url: /.*
+    static_files: index.html
+    upload: index.html
+    secure: always
