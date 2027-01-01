@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Niyas Moozhikchalil — Senior Auditor &amp; Finance Professional</title>
   <meta
     name="description"
-    content="Executive profile of Niyas Moozhikchalil — Senior Auditor and Finance &amp; Accounts professional with 14+ years of experience across internal audit, accounts payable/receivable, GST/TDS/TCS compliance, Tally ERP, and SAP B1."
+    content="Interactive executive profile of Niyas Moozhikchalil — Senior Auditor and Finance &amp; Accounts professional with 14+ years of experience across internal audit, accounts payable/receivable, GST/TDS/TCS compliance, Tally ERP, and SAP B1."
   />
   <meta property="og:title" content="Niyas Moozhikchalil — Senior Auditor &amp; Finance Professional" />
   <meta
@@ -14,7 +14,7 @@
     content="14+ years in Finance, Accounts, Internal Audit, and Statutory Compliance across Automotive, Transportation, and Real Estate."
   />
   <meta property="og:type" content="profile" />
-  <meta name="theme-color" content="#14212b" />
+  <meta name="theme-color" content="#faf8f4" id="theme-color-meta" />
   <link
     rel="icon"
     type="image/svg+xml"
@@ -27,210 +27,388 @@
     href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("nm-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = saved === "dark" || saved === "light" ? saved : (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a href="#workspace" class="skip-link">Skip to profile content</a>
 
+  <!-- Top Utility Header -->
   <header class="site-header" id="top-nav">
     <div class="container header-inner">
-      <a href="#hero" class="brand" aria-label="Niyas Moozhikchalil Home">
+      <a href="#about" class="brand" data-go-tab="about" aria-label="Niyas Moozhikchalil Home">
         <span class="brand-monogram" aria-hidden="true">NM</span>
         <span class="brand-text">
           <strong>Niyas Moozhikchalil</strong>
-          <span>Finance &amp; Internal Audit</span>
+          <span>Senior Auditor &middot; Finance</span>
         </span>
       </a>
 
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#summary">Summary</a>
-        <a href="#experience">Experience</a>
-        <a href="#competencies">Competencies</a>
-        <a href="#credentials">Credentials</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
       <div class="header-actions">
-        <button type="button" class="btn btn-outline btn-sm" id="print-cv-btn" title="Print or save a clean PDF copy of this profile">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle-btn"
+          aria-label="Switch to dark mode"
+          title="Toggle light / dark mode"
+        >
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <span class="theme-label" id="theme-label">Dark</span>
+        </button>
+
+        <button type="button" class="btn btn-outline btn-sm" id="print-cv-btn" title="Print or save complete CV as PDF">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <polyline points="6 9 6 2 18 2 18 9"></polyline>
             <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
             <rect x="6" y="14" width="12" height="8"></rect>
           </svg>
-          <span>Save PDF</span>
-        </button>
-        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
-          <span></span>
-          <span></span>
+          <span class="btn-label">Save PDF</span>
         </button>
       </div>
-    </div>
-
-    <div class="mobile-nav" id="mobile-nav" hidden>
-      <a href="#summary">Summary</a>
-      <a href="#experience">Experience</a>
-      <a href="#competencies">Competencies</a>
-      <a href="#credentials">Credentials</a>
-      <a href="#contact">Contact</a>
     </div>
   </header>
 
-  <main id="main-content">
-    <!-- Hero Section -->
-    <section class="hero" id="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
+  <main class="container page-shell">
+    <!-- Persistent Executive Profile Banner -->
+    <section class="profile-banner" aria-label="Profile overview">
+      <div class="banner-main">
+        <div class="portrait-wrap">
+          <img
+            src="assets/portrait.jpg"
+            alt="Portrait photograph of Niyas Moozhikchalil in formal dark suit and patterned blue tie"
+            width="303"
+            height="300"
+            loading="eager"
+          />
+        </div>
+
+        <div class="banner-identity">
           <p class="eyebrow">Calicut &amp; Malappuram, Kerala, India</p>
           <h1>Niyas Moozhikchalil</h1>
-          <p class="hero-role">
-            Senior Auditor &amp; Financial Professional specializing in Accounts Payable,
+          <p class="banner-role">
+            Senior Auditor &amp; Financial Professional &mdash; Accounts Payable,
             Accounts Receivable, Statutory Compliance &amp; Internal Control.
           </p>
-          <p class="hero-summary">
-            Over 14 years of hands-on leadership across automotive dealership groups,
-            transportation, and real estate—delivering accurate financial reporting,
-            regulatory compliance, and disciplined cash flow governance.
-          </p>
 
-          <div class="hero-cta">
-            <a href="#contact" class="btn btn-primary" id="hero-contact-btn">Get in touch</a>
-            <a href="#experience" class="btn btn-secondary" id="hero-experience-btn">Explore career record</a>
+          <div class="banner-actions">
+            <button type="button" class="btn btn-primary btn-sm" data-go-tab="contact" id="banner-contact-btn">
+              Contact Me
+            </button>
+            <a
+              href="https://wa.me/919645802076?text=Hello%20Niyas%2C%20I%20viewed%20your%20profile%20website."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary btn-sm"
+              id="banner-whatsapp-btn"
+            >
+              WhatsApp
+            </a>
+            <button type="button" class="btn btn-outline btn-sm" id="save-vcard-btn">
+              Save Contact (.vcf)
+            </button>
           </div>
-
-          <dl class="hero-stats" aria-label="Career highlights">
-            <div class="stat-item">
-              <dt>Experience</dt>
-              <dd>14+ Years</dd>
-            </div>
-            <div class="stat-item">
-              <dt>Current Role</dt>
-              <dd>Senior Auditor</dd>
-            </div>
-            <div class="stat-item">
-              <dt>Sectors</dt>
-              <dd>3 Industries</dd>
-            </div>
-            <div class="stat-item">
-              <dt>Languages</dt>
-              <dd>4 Spoken</dd>
-            </div>
-          </dl>
         </div>
-
-        <aside class="hero-portrait-wrap" aria-label="Portrait and quick details">
-          <div class="portrait-frame">
-            <div class="portrait-inner">
-              <img
-                src="assets/portrait.jpg?v=2"
-                alt="Studio portrait photograph of Niyas Moozhikchalil in a blue button-down shirt against a warm neutral backdrop"
-                width="800"
-                height="800"
-                loading="eager"
-              />
-            </div>
-            <div class="portrait-caption">
-              <span class="caption-label">Currently at</span>
-              <strong class="caption-title">APCO Group &mdash; Corporate Office, Calicut</strong>
-              <span class="caption-sub">Auditing APCO Honda, APCO Suzuki &amp; APCO Hyundai</span>
-            </div>
-          </div>
-        </aside>
       </div>
+
+      <dl class="banner-metrics" aria-label="Career highlights">
+        <div class="metric">
+          <dt>Experience</dt>
+          <dd>14+ Years</dd>
+        </div>
+        <div class="metric">
+          <dt>Current Role</dt>
+          <dd>Senior Auditor</dd>
+        </div>
+        <div class="metric">
+          <dt>Current Group</dt>
+          <dd>APCO Group</dd>
+        </div>
+        <div class="metric">
+          <dt>Languages</dt>
+          <dd>4 Spoken</dd>
+        </div>
+      </dl>
     </section>
 
-    <!-- Executive Summary -->
-    <section class="section section-tinted" id="summary">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-index">01</span>
-          <div>
-            <h2>Executive Summary</h2>
-            <p class="section-subtitle">Precision, timeliness, and governance across every disbursement cycle.</p>
-          </div>
+    <!-- Interactive Tab Navigation -->
+    <div class="tab-nav-wrap" id="workspace">
+      <div class="tablist" role="tablist" aria-label="Profile sections">
+        <button
+          type="button"
+          role="tab"
+          id="tab-about"
+          class="tab-btn is-active"
+          aria-selected="true"
+          aria-controls="panel-about"
+          data-tab="about"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span>About</span>
+        </button>
+
+        <button
+          type="button"
+          role="tab"
+          id="tab-experience"
+          class="tab-btn"
+          aria-selected="false"
+          aria-controls="panel-experience"
+          data-tab="experience"
+          tabindex="-1"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+          </svg>
+          <span>Experience</span>
+          <span class="tab-count">5</span>
+        </button>
+
+        <button
+          type="button"
+          role="tab"
+          id="tab-skills"
+          class="tab-btn"
+          aria-selected="false"
+          aria-controls="panel-skills"
+          data-tab="skills"
+          tabindex="-1"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 11 12 14 22 4"></polyline>
+            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+          </svg>
+          <span>Skills &amp; Tools</span>
+        </button>
+
+        <button
+          type="button"
+          role="tab"
+          id="tab-credentials"
+          class="tab-btn"
+          aria-selected="false"
+          aria-controls="panel-credentials"
+          data-tab="credentials"
+          tabindex="-1"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+          </svg>
+          <span>Credentials</span>
+        </button>
+
+        <button
+          type="button"
+          role="tab"
+          id="tab-contact"
+          class="tab-btn"
+          aria-selected="false"
+          aria-controls="panel-contact"
+          data-tab="contact"
+          tabindex="-1"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+          <span>Contact</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Tab Panels -->
+    <div class="panels-container">
+      <!-- PANEL 1: ABOUT -->
+      <section
+        id="panel-about"
+        class="tab-panel is-active"
+        role="tabpanel"
+        aria-labelledby="tab-about"
+      >
+        <div class="panel-header print-only-heading">
+          <h2>Executive Summary</h2>
         </div>
 
-        <div class="summary-grid reveal">
-          <div class="summary-lead">
+        <div class="about-grid">
+          <div class="about-lead card">
+            <span class="kicker">Executive Summary</span>
+            <h2>Precision, timeliness, and governance across every disbursement cycle.</h2>
             <p>
               An enterprising, hardworking, and technically skilled finance specialist
               recognized for accuracy, attention to detail, and timeliness in managing
               disbursement functions for diverse employers across Kerala.
             </p>
             <p>
-              Combines deep operational fluency in day-to-day bookkeeping, reconciliations,
-              and tax filings with cross-branch internal auditing and senior management
-              advisory.
+              Currently serving as <strong>Senior Auditor at APCO Group (Corporate Office, Calicut)</strong>,
+              conducting internal audits for APCO Honda, APCO Suzuki, and APCO Hyundai—combining
+              hands-on bookkeeping, reconciliations, and statutory tax compliance with branch-level
+              internal control review and management reporting.
             </p>
           </div>
 
-          <ul class="summary-pillars">
-            <li>
-              <span class="pillar-num">I</span>
-              <div>
-                <h3>Accounts Management (AP &amp; AR)</h3>
-                <p>End-to-end ownership of receivables, vendor payables, payment authorizations, collections, and ageing discipline.</p>
-              </div>
-            </li>
-            <li>
-              <span class="pillar-num">II</span>
-              <div>
-                <h3>Reporting &amp; Stakeholder Clarity</h3>
-                <p>Creates and distributes structured AP, MIS, fund-status, and audit reports to support senior leadership decisions.</p>
-              </div>
-            </li>
-            <li>
-              <span class="pillar-num">III</span>
-              <div>
-                <h3>Internal &amp; External Query Resolution</h3>
-                <p>Trusted point of escalation for resolving account discrepancies across internal business teams and external suppliers.</p>
-              </div>
-            </li>
-            <li>
-              <span class="pillar-num">IV</span>
-              <div>
-                <h3>Leadership &amp; Collaboration</h3>
-                <p>Demonstrated strength in influencing, organization, communication, and driving team efficiency across branch networks.</p>
-              </div>
-            </li>
-          </ul>
+          <div class="pillars-grid">
+            <article class="pillar-card">
+              <span class="pillar-num">01</span>
+              <h3>AP &amp; AR Management</h3>
+              <p>End-to-end ownership of receivables, vendor payables, payment authorizations, collections, and ageing discipline.</p>
+            </article>
+            <article class="pillar-card">
+              <span class="pillar-num">02</span>
+              <h3>Structured Reporting</h3>
+              <p>Creates and distributes AP, MIS, fund-status, stock ageing, and audit reports to support leadership decisions.</p>
+            </article>
+            <article class="pillar-card">
+              <span class="pillar-num">03</span>
+              <h3>Query Resolution</h3>
+              <p>Recognized for swiftly resolving account discrepancies across internal business teams and external suppliers.</p>
+            </article>
+            <article class="pillar-card">
+              <span class="pillar-num">04</span>
+              <h3>Leadership &amp; Rigor</h3>
+              <p>Strong influencing, organization, communication, and teamwork across multi-branch dealership environments.</p>
+            </article>
+          </div>
         </div>
-      </div>
-    </section>
 
-    <!-- Career Experience -->
-    <section class="section" id="experience">
-      <div class="container">
-        <div class="section-head section-head-row reveal">
-          <div class="section-head-left">
-            <span class="section-index">02</span>
+        <!-- Interactive Career Progression Bar -->
+        <div class="card journey-card">
+          <div class="journey-head">
             <div>
-              <h2>Career Contour</h2>
-              <p class="section-subtitle">Progressive leadership roles across automotive, transportation, and real estate.</p>
+              <span class="kicker">Career Progression (2012 &ndash; Present)</span>
+              <h3>Select a role to jump directly to its responsibilities</h3>
             </div>
+            <button type="button" class="text-link" data-go-tab="experience">
+              View all 5 roles &rarr;
+            </button>
           </div>
 
-          <div class="filter-bar" role="group" aria-label="Filter experience by industry">
-            <button type="button" class="filter-btn is-active" data-filter="all" id="filter-all">All Roles (5)</button>
-            <button type="button" class="filter-btn" data-filter="automotive" id="filter-automotive">Automotive</button>
-            <button type="button" class="filter-btn" data-filter="transportation" id="filter-transportation">Transportation</button>
-            <button type="button" class="filter-btn" data-filter="real-estate" id="filter-real-estate">Real Estate</button>
+          <div class="journey-track" role="list">
+            <button type="button" class="journey-step" data-jump-role="role-carino" role="listitem">
+              <span class="j-year">2012&ndash;2014</span>
+              <strong>Accountant</strong>
+              <span class="j-co">Carino Holdings</span>
+              <span class="j-tag">Real Estate</span>
+            </button>
+            <button type="button" class="journey-step" data-jump-role="role-apco-auto" role="listitem">
+              <span class="j-year">2015&ndash;2019</span>
+              <strong>Senior Accountant</strong>
+              <span class="j-co">APCO Automobiles</span>
+              <span class="j-tag">Automotive</span>
+            </button>
+            <button type="button" class="journey-step" data-jump-role="role-efast" role="listitem">
+              <span class="j-year">2019&ndash;2020</span>
+              <strong>Senior Associate</strong>
+              <span class="j-co">E-Fast Transports</span>
+              <span class="j-tag">Transportation</span>
+            </button>
+            <button type="button" class="journey-step" data-jump-role="role-rotana" role="listitem">
+              <span class="j-year">2021&ndash;2023</span>
+              <strong>Senior Accountant</strong>
+              <span class="j-co">Rotana Motor</span>
+              <span class="j-tag">Automotive</span>
+            </button>
+            <button type="button" class="journey-step is-current" data-jump-role="role-apco-group" role="listitem">
+              <span class="j-year">2024&ndash;Present</span>
+              <strong>Senior Auditor</strong>
+              <span class="j-co">APCO Group</span>
+              <span class="j-tag">Automotive</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANEL 2: EXPERIENCE -->
+      <section
+        id="panel-experience"
+        class="tab-panel"
+        role="tabpanel"
+        aria-labelledby="tab-experience"
+        hidden
+      >
+        <div class="panel-header">
+          <div>
+            <h2>Career Contour</h2>
+            <p class="panel-sub">Filter by industry, search keywords (e.g., <em>GST</em>, <em>Tally</em>, <em>audit</em>), or expand roles.</p>
+          </div>
+          <div class="exp-toolbar-actions">
+            <button type="button" class="btn btn-outline btn-sm" id="toggle-all-roles-btn">
+              Collapse all
+            </button>
           </div>
         </div>
 
-        <div class="timeline" id="experience-timeline">
+        <div class="controls-bar">
+          <div class="filter-bar" role="group" aria-label="Filter experience by industry">
+            <button type="button" class="filter-btn is-active" data-filter="all" id="filter-all">All (5)</button>
+            <button type="button" class="filter-btn" data-filter="automotive" id="filter-automotive">Automotive (3)</button>
+            <button type="button" class="filter-btn" data-filter="transportation" id="filter-transportation">Transportation (1)</button>
+            <button type="button" class="filter-btn" data-filter="real-estate" id="filter-real-estate">Real Estate (1)</button>
+          </div>
+
+          <div class="search-wrap">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="exp-search"
+              placeholder="Search roles &amp; responsibilities..."
+              aria-label="Search experience"
+            />
+            <button type="button" class="search-clear" id="exp-search-clear" aria-label="Clear search" hidden>&times;</button>
+          </div>
+        </div>
+
+        <p class="results-meta" id="exp-results-meta" aria-live="polite">Showing 5 of 5 roles</p>
+
+        <div class="roles-list" id="experience-timeline">
           <!-- Role 1 -->
-          <article class="role-item reveal" data-industry="automotive">
-            <div class="role-meta">
-              <time class="role-date">2024 &ndash; Present</time>
-              <span class="role-sector">Automotive</span>
-              <span class="role-location">Corporate Office, Calicut</span>
-            </div>
-            <div class="role-body">
-              <header class="role-header">
+          <article class="role-card is-open" id="role-apco-group" data-industry="automotive">
+            <button type="button" class="role-trigger" aria-expanded="true" aria-controls="body-apco-group">
+              <div class="role-trigger-left">
+                <span class="role-date">2024 &ndash; Present</span>
+                <span class="role-sector">Automotive</span>
+              </div>
+              <div class="role-trigger-main">
                 <h3>Senior Auditor</h3>
-                <p class="role-company">APCO Group</p>
+                <p class="role-company">APCO Group &middot; Corporate Office, Calicut</p>
                 <p class="role-scope">Internal audits for APCO Honda, APCO Suzuki &amp; APCO Hyundai</p>
-              </header>
+              </div>
+              <span class="role-chevron" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </span>
+            </button>
+            <div class="role-details" id="body-apco-group">
               <ul class="role-points">
                 <li>Conducted internal audits across multiple divisions to ensure financial accuracy, compliance, and adherence to company policies.</li>
                 <li>Reviewed and verified branch-level financial transactions, ledgers, and monthly reports for accuracy and completeness.</li>
@@ -239,20 +417,33 @@
                 <li>Collaborated with dealership teams to enhance and streamline internal reporting systems.</li>
                 <li>Prepared and presented comprehensive audit reports to senior management, supporting strategic decision-making.</li>
               </ul>
+              <div class="role-tags">
+                <span>Internal Audit</span>
+                <span>GST &amp; TDS</span>
+                <span>Financial Governance</span>
+                <span>Management Reporting</span>
+              </div>
             </div>
           </article>
 
           <!-- Role 2 -->
-          <article class="role-item reveal" data-industry="automotive">
-            <div class="role-meta">
-              <time class="role-date">2021 &ndash; 2023</time>
-              <span class="role-sector">Automotive</span>
-            </div>
-            <div class="role-body">
-              <header class="role-header">
+          <article class="role-card is-open" id="role-rotana" data-industry="automotive">
+            <button type="button" class="role-trigger" aria-expanded="true" aria-controls="body-rotana">
+              <div class="role-trigger-left">
+                <span class="role-date">2021 &ndash; 2023</span>
+                <span class="role-sector">Automotive</span>
+              </div>
+              <div class="role-trigger-main">
                 <h3>Senior Accountant</h3>
                 <p class="role-company">Rotana Motor Private Ltd</p>
-              </header>
+              </div>
+              <span class="role-chevron" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </span>
+            </button>
+            <div class="role-details" id="body-rotana">
               <ul class="role-points">
                 <li>Handled bank reconciliations, real-time fund tracking, and monthly accounts closing.</li>
                 <li>Managed stock reviews, updates in Tally, stock ageing, and transfer pricing reports.</li>
@@ -261,20 +452,34 @@
                 <li>Processed invoices in Tally and generated MIS reports for management.</li>
                 <li>Managed road tax payments and supported finance operations across multiple functions.</li>
               </ul>
+              <div class="role-tags">
+                <span>Tally ERP</span>
+                <span>e-Invoicing &amp; e-Way Bills</span>
+                <span>AP / AR</span>
+                <span>Stock Ageing</span>
+                <span>MIS</span>
+              </div>
             </div>
           </article>
 
           <!-- Role 3 -->
-          <article class="role-item reveal" data-industry="transportation">
-            <div class="role-meta">
-              <time class="role-date">2019 &ndash; 2020</time>
-              <span class="role-sector">Transportation</span>
-            </div>
-            <div class="role-body">
-              <header class="role-header">
+          <article class="role-card is-open" id="role-efast" data-industry="transportation">
+            <button type="button" class="role-trigger" aria-expanded="true" aria-controls="body-efast">
+              <div class="role-trigger-left">
+                <span class="role-date">2019 &ndash; 2020</span>
+                <span class="role-sector">Transportation</span>
+              </div>
+              <div class="role-trigger-main">
                 <h3>Senior Associate &ndash; Accounts &amp; Finance</h3>
                 <p class="role-company">E-Fast Transports LLP</p>
-              </header>
+              </div>
+              <span class="role-chevron" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </span>
+            </button>
+            <div class="role-details" id="body-efast">
               <ul class="role-points">
                 <li>Calculated driver travel and daily allowances with accuracy and maintained expense trackers for transport operations.</li>
                 <li>Authorised payments, finalised accounts, and prepared Profit &amp; Loss statements.</li>
@@ -283,20 +488,33 @@
                 <li>Supervised salary structures and ensured compliance with GST, TDS, and TCS regulations.</li>
                 <li>Processed invoices and vouchers in Tally with accuracy and timeliness.</li>
               </ul>
+              <div class="role-tags">
+                <span>P&amp;L Finalisation</span>
+                <span>Payroll</span>
+                <span>Cash Flow</span>
+                <span>GST / TDS / TCS</span>
+              </div>
             </div>
           </article>
 
           <!-- Role 4 -->
-          <article class="role-item reveal" data-industry="automotive">
-            <div class="role-meta">
-              <time class="role-date">2015 &ndash; 2019</time>
-              <span class="role-sector">Automotive</span>
-            </div>
-            <div class="role-body">
-              <header class="role-header">
+          <article class="role-card is-open" id="role-apco-auto" data-industry="automotive">
+            <button type="button" class="role-trigger" aria-expanded="true" aria-controls="body-apco-auto">
+              <div class="role-trigger-left">
+                <span class="role-date">2015 &ndash; 2019</span>
+                <span class="role-sector">Automotive</span>
+              </div>
+              <div class="role-trigger-main">
                 <h3>Senior Accountant</h3>
                 <p class="role-company">APCO Automobiles Pvt Ltd</p>
-              </header>
+              </div>
+              <span class="role-chevron" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </span>
+            </button>
+            <div class="role-details" id="body-apco-auto">
               <ul class="role-points">
                 <li>Performed bank reconciliations and managed fund status reports.</li>
                 <li>Conducted regular stock reviews and prepared stock aging reports.</li>
@@ -306,20 +524,33 @@
                 <li>Assisted the financial controller in annual audits and ensured compliance.</li>
                 <li>Managed vehicle delivery forms, issued gate passes, and controlled vehicle movements for seamless operations.</li>
               </ul>
+              <div class="role-tags">
+                <span>Bank Reconciliation</span>
+                <span>Annual Audits</span>
+                <span>Vendor Cycles</span>
+                <span>Stock Reviews</span>
+              </div>
             </div>
           </article>
 
           <!-- Role 5 -->
-          <article class="role-item reveal" data-industry="real-estate">
-            <div class="role-meta">
-              <time class="role-date">2012 &ndash; 2014</time>
-              <span class="role-sector">Real Estate</span>
-            </div>
-            <div class="role-body">
-              <header class="role-header">
+          <article class="role-card is-open" id="role-carino" data-industry="real-estate">
+            <button type="button" class="role-trigger" aria-expanded="true" aria-controls="body-carino">
+              <div class="role-trigger-left">
+                <span class="role-date">2012 &ndash; 2014</span>
+                <span class="role-sector">Real Estate</span>
+              </div>
+              <div class="role-trigger-main">
                 <h3>Accountant</h3>
                 <p class="role-company">Carino Holdings Pvt Ltd</p>
-              </header>
+              </div>
+              <span class="role-chevron" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </span>
+            </button>
+            <div class="role-details" id="body-carino">
               <ul class="role-points">
                 <li>Verified cash books and conducted monthly accounts closing with detailed MIS reporting.</li>
                 <li>Generated debtor and creditor overdue reports and reconciled bank statements.</li>
@@ -327,164 +558,279 @@
                 <li>Managed petty cash and prepared payment and receipt vouchers in Tally.</li>
                 <li>Delivered support for customer services and administrative functions as required.</li>
               </ul>
+              <div class="role-tags">
+                <span>Cash Books</span>
+                <span>Petty Cash</span>
+                <span>Tally ERP</span>
+                <span>MIS Reporting</span>
+              </div>
             </div>
           </article>
         </div>
-      </div>
-    </section>
 
-    <!-- Core Competencies & IT Systems -->
-    <section class="section section-tinted" id="competencies">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-index">03</span>
+        <div class="empty-state" id="exp-empty" hidden>
+          <p>No roles match your current filter or search term.</p>
+          <button type="button" class="btn btn-outline btn-sm" id="reset-exp-filters">Reset filters</button>
+        </div>
+      </section>
+
+      <!-- PANEL 3: SKILLS & TOOLS -->
+      <section
+        id="panel-skills"
+        class="tab-panel"
+        role="tabpanel"
+        aria-labelledby="tab-skills"
+        hidden
+      >
+        <div class="panel-header">
           <div>
             <h2>Core Competencies &amp; Systems</h2>
-            <p class="section-subtitle">Structured accounting discipline backed by enterprise software and statutory rigor.</p>
+            <p class="panel-sub">Filter by category or click any skill to see matching roles in Experience.</p>
           </div>
         </div>
 
-        <div class="competency-layout reveal">
-          <div class="comp-column">
-            <h3>Financial &amp; Accounting Disciplines</h3>
-            <ul class="comp-list">
-              <li>Financial Computing</li>
-              <li>Book Keeping</li>
-              <li>Accounts Payable</li>
-              <li>Accounts Receivable</li>
-              <li>General Administration &amp; Internal Control Review</li>
-              <li>Cost Control</li>
-              <li>Petty Cash Management &amp; Payment Transactions</li>
-              <li>Payroll Management</li>
-              <li>Journal Entries &amp; General Ledger</li>
-            </ul>
-          </div>
-
-          <div class="comp-column">
-            <h3>Statutory &amp; Reporting Scope</h3>
-            <ul class="comp-list comp-list-green">
-              <li>GST Compliance, e-Invoicing &amp; e-Way Bills</li>
-              <li>TDS &amp; TCS Regulatory Filings</li>
-              <li>Internal &amp; Annual Audit Support</li>
-              <li>Bank Reconciliations &amp; Fund Tracking</li>
-              <li>MIS, Stock Ageing &amp; Transfer Pricing Reports</li>
-              <li>Profit &amp; Loss Finalisation</li>
-              <li>Road Tax &amp; Statutory Disbursements</li>
-            </ul>
-          </div>
-
-          <div class="comp-column">
-            <h3>IT &amp; ERP Platforms</h3>
-            <div class="tools-stack">
-              <div class="tool-item">
-                <strong>Tally ERP</strong>
-                <span>Vouchers, stock updates, ageing &amp; reporting</span>
-              </div>
-              <div class="tool-item">
-                <strong>SAP B1</strong>
-                <span>Enterprise accounting &amp; financial workflows</span>
-              </div>
-              <div class="tool-item">
-                <strong>Microsoft Office</strong>
-                <span>MIS spreadsheets, documentation &amp; reports</span>
-              </div>
-              <div class="tool-item">
-                <strong>Microsoft Outlook</strong>
-                <span>Internal &amp; supplier correspondence</span>
-              </div>
-              <div class="tool-item">
-                <strong>Computer &amp; Internet</strong>
-                <span>Digital filing, e-invoicing &amp; online compliance portals</span>
-              </div>
-            </div>
-          </div>
+        <div class="filter-bar skills-filter-bar" role="group" aria-label="Filter skills by category">
+          <button type="button" class="skill-filter-btn is-active" data-skill-cat="all">All Skills</button>
+          <button type="button" class="skill-filter-btn" data-skill-cat="accounting">Accounting &amp; Controls</button>
+          <button type="button" class="skill-filter-btn" data-skill-cat="compliance">Tax, Audit &amp; Reporting</button>
+          <button type="button" class="skill-filter-btn" data-skill-cat="systems">ERP &amp; IT Platforms</button>
         </div>
-      </div>
-    </section>
 
-    <!-- Education, Achievements & Languages -->
-    <section class="section" id="credentials">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-index">04</span>
+        <div class="skills-grid" id="skills-grid">
+          <button type="button" class="skill-chip" data-skill-cat="accounting" data-search="financial">
+            <strong>Financial Computing</strong>
+            <span>Accounting &amp; Controls</span>
+          </button>
+          <button type="button" class="skill-chip" data-skill-cat="accounting" data-search="ledgers">
+            <strong>Book Keeping</strong>
+            <span>Accounting &amp; Controls</span>
+          </button>
+          <button type="button" class="skill-chip" data-skill-cat="accounting" data-search="payable">
+            <strong>Accounts Payable (AP)</strong>
+            <span>Accounting &amp; Controls</span>
+          </button>
+          <button type="button" class="skill-chip" data-skill-cat="accounting" data-search="receivable">
+            <strong>Accounts Receivable (AR)</strong>
+            <span>Accounting &amp; Controls</span>
+          </button>
+          <button type="button" class="skill-chip" data-skill-cat="accounting" data-search="control">
+            <strong>Internal Control Review</strong>
+            <span>General Administration</span>
+          </button>
+          <button type="button" class="skill-chip" data-skill-cat="accounting" data-search="cash flow">
+            <strong>Cost Control</strong>
+            <span>Accounting &amp; Controls</span>
+          </button>
+          <button type="button" class="skill-chip" data-skill-cat="accounting" data-search="petty cash">
+            <strong>Petty Cash &amp; Payments</strong>
+            <span>Disbursement Ops</span>
+          </button>
+          <button type="button" class="skill-chip" data-skill-cat="accounting" data-search="salary">
+            <strong>Payroll Management</strong>
+            <span>Accounting &amp; Controls</span>
+          </button>
+          <button type="button" class="skill-chip" data-skill-cat="accounting" data-search="ledgers">
+            <strong>Journal Entries &amp; General Ledger</strong>
+            <span>Accounting &amp; Controls</span>
+          </button>
+
+          <button type="button" class="skill-chip is-heritage" data-skill-cat="compliance" data-search="GST">
+            <strong>GST Compliance &amp; e-Invoicing</strong>
+            <span>e-Way Bills &amp; Filings</span>
+          </button>
+          <button type="button" class="skill-chip is-heritage" data-skill-cat="compliance" data-search="TDS">
+            <strong>TDS &amp; TCS Compliance</strong>
+            <span>Statutory Regulations</span>
+          </button>
+          <button type="button" class="skill-chip is-heritage" data-skill-cat="compliance" data-search="audit">
+            <strong>Internal &amp; Annual Audits</strong>
+            <span>Governance &amp; Policy</span>
+          </button>
+          <button type="button" class="skill-chip is-heritage" data-skill-cat="compliance" data-search="reconcil">
+            <strong>Bank Reconciliations</strong>
+            <span>Real-time Fund Tracking</span>
+          </button>
+          <button type="button" class="skill-chip is-heritage" data-skill-cat="compliance" data-search="MIS">
+            <strong>MIS &amp; Stock Ageing</strong>
+            <span>Transfer Pricing Reports</span>
+          </button>
+          <button type="button" class="skill-chip is-heritage" data-skill-cat="compliance" data-search="Profit">
+            <strong>Profit &amp; Loss Finalisation</strong>
+            <span>Monthly &amp; Annual Close</span>
+          </button>
+          <button type="button" class="skill-chip is-heritage" data-skill-cat="compliance" data-search="road tax">
+            <strong>Road Tax &amp; Disbursements</strong>
+            <span>Automotive Compliance</span>
+          </button>
+
+          <button type="button" class="skill-chip is-system" data-skill-cat="systems" data-search="Tally">
+            <strong>Tally ERP</strong>
+            <span>Vouchers, stock updates &amp; ageing</span>
+          </button>
+          <button type="button" class="skill-chip is-system" data-skill-cat="systems" data-search="">
+            <strong>SAP B1</strong>
+            <span>Enterprise accounting workflows</span>
+          </button>
+          <button type="button" class="skill-chip is-system" data-skill-cat="systems" data-search="MIS">
+            <strong>Microsoft Office</strong>
+            <span>MIS spreadsheets &amp; reporting</span>
+          </button>
+          <button type="button" class="skill-chip is-system" data-skill-cat="systems" data-search="">
+            <strong>Microsoft Outlook</strong>
+            <span>Internal &amp; supplier correspondence</span>
+          </button>
+          <button type="button" class="skill-chip is-system" data-skill-cat="systems" data-search="e-invoices">
+            <strong>Computer &amp; Internet</strong>
+            <span>Online filing &amp; compliance portals</span>
+          </button>
+        </div>
+
+        <p class="skills-hint">
+          Tip: Click any skill card above to automatically switch to <strong>Experience</strong> and highlight matching roles.
+        </p>
+      </section>
+
+      <!-- PANEL 4: CREDENTIALS -->
+      <section
+        id="panel-credentials"
+        class="tab-panel"
+        role="tabpanel"
+        aria-labelledby="tab-credentials"
+        hidden
+      >
+        <div class="panel-header">
           <div>
             <h2>Credentials &amp; Recognition</h2>
-            <p class="section-subtitle">Academic foundation, workplace honors, and multilingual fluency.</p>
+            <p class="panel-sub">Academic background, workplace achievements, languages, and personal interests.</p>
           </div>
         </div>
 
-        <div class="credentials-grid reveal">
-          <div class="cred-block">
-            <span class="cred-label">Education</span>
-            <h3>Bachelor of Commerce (Finance)</h3>
+        <div class="credentials-grid">
+          <article class="card cred-card">
+            <span class="kicker">Education</span>
+            <h3 class="cred-title">B.Com. (Finance)</h3>
             <p class="cred-org">University of Calicut</p>
             <p class="cred-detail">Second Class &middot; Graduated 2011</p>
-          </div>
+          </article>
 
-          <div class="cred-block">
-            <span class="cred-label">Key Achievements</span>
+          <article class="card cred-card">
+            <span class="kicker">Achievements</span>
             <ul class="achievement-list">
               <li>Recognized for implementing modern learning tools and techniques to improve workplace efficiency.</li>
               <li>Maintained a flawless attendance record throughout the career.</li>
               <li>Consistently met deadlines with high-quality financial deliverables.</li>
             </ul>
-          </div>
+          </article>
 
-          <div class="cred-block">
-            <span class="cred-label">Languages</span>
+          <article class="card cred-card">
+            <span class="kicker">Languages</span>
             <ul class="lang-list">
               <li>English</li>
               <li>Malayalam</li>
               <li>Hindi</li>
               <li>Tamil</li>
             </ul>
-            <div class="interests-row">
-              <span class="cred-label">Interests</span>
-              <p>Chess &middot; Listening to Music &middot; Watching Movies</p>
+            <div class="interests-block">
+              <span class="kicker">Interests</span>
+              <div class="interest-tags">
+                <span>Chess</span>
+                <span>Listening to Music</span>
+                <span>Watching Movies</span>
+              </div>
             </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- PANEL 5: CONTACT -->
+      <section
+        id="panel-contact"
+        class="tab-panel"
+        role="tabpanel"
+        aria-labelledby="tab-contact"
+        hidden
+      >
+        <div class="panel-header">
+          <div>
+            <h2>Get in Touch</h2>
+            <p class="panel-sub">Open to senior accounting, internal audit, financial governance, and AP/AR opportunities.</p>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- Contact Section -->
-    <section class="section contact-section" id="contact">
-      <div class="container contact-inner reveal">
-        <div class="contact-copy">
-          <span class="section-index section-index-light">05</span>
-          <h2>Let&rsquo;s Connect</h2>
-          <p>
-            Available for discussions regarding senior accounting, internal audit,
-            financial governance, and AP/AR leadership opportunities.
-          </p>
-          <p class="contact-location">
-            Based in Malappuram &amp; Calicut, Kerala, India.
-          </p>
-        </div>
+        <div class="contact-layout">
+          <div class="contact-channels">
+            <div class="card contact-tile">
+              <div>
+                <span class="kicker">Email</span>
+                <a href="mailto:niyas16mc@gmail.com" class="contact-value">niyas16mc@gmail.com</a>
+              </div>
+              <button type="button" class="copy-btn" data-copy="niyas16mc@gmail.com" id="copy-email-btn">
+                Copy
+              </button>
+            </div>
 
-        <div class="contact-actions">
-          <div class="contact-card">
-            <span class="contact-card-label">Email</span>
-            <a href="mailto:niyas16mc@gmail.com" class="contact-value">niyas16mc@gmail.com</a>
-            <button type="button" class="copy-btn" data-copy="niyas16mc@gmail.com" id="copy-email-btn">
-              Copy
+            <div class="card contact-tile">
+              <div>
+                <span class="kicker">Phone / WhatsApp</span>
+                <a href="tel:+919645802076" class="contact-value">+91 96458 02076</a>
+              </div>
+              <div class="tile-actions">
+                <a
+                  href="https://wa.me/919645802076?text=Hello%20Niyas%2C%20I%20found%20your%20profile%20online."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="copy-btn"
+                >
+                  Chat
+                </a>
+                <button type="button" class="copy-btn" data-copy="+919645802076" id="copy-phone-btn">
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="card contact-tile">
+              <div>
+                <span class="kicker">Location</span>
+                <p class="contact-value">Malappuram &amp; Calicut, Kerala, India</p>
+              </div>
+              <button type="button" class="copy-btn" id="contact-vcard-btn">
+                .vcf
+              </button>
+            </div>
+
+            <button type="button" class="btn btn-primary full-width" id="footer-print-btn">
+              Print / Download Clean CV (PDF)
             </button>
           </div>
 
-          <div class="contact-card">
-            <span class="contact-card-label">Phone / WhatsApp</span>
-            <a href="tel:+919645802076" class="contact-value">+91 96458 02076</a>
-            <button type="button" class="copy-btn" data-copy="+919645802076" id="copy-phone-btn">
-              Copy
-            </button>
-          </div>
+          <form class="card inquiry-form" id="inquiry-form">
+            <span class="kicker">Quick Message Draft</span>
+            <h3>Compose an email to Niyas</h3>
+            <p class="form-note">Opens your email client pre-addressed to <code>niyas16mc@gmail.com</code>.</p>
 
-          <button type="button" class="btn btn-light contact-print-btn" id="footer-print-btn">
-            Print / Download Clean CV (PDF)
-          </button>
+            <label class="field">
+              <span>Your Name</span>
+              <input type="text" id="inq-name" placeholder="e.g., Hiring Manager" required />
+            </label>
+
+            <label class="field">
+              <span>Company / Role (optional)</span>
+              <input type="text" id="inq-company" placeholder="e.g., Finance Controller Opportunity" />
+            </label>
+
+            <label class="field">
+              <span>Message</span>
+              <textarea id="inq-message" rows="4" placeholder="Write a brief note..." required></textarea>
+            </label>
+
+            <button type="submit" class="btn btn-primary full-width">
+              Open Email Draft
+            </button>
+          </form>
         </div>
-      </div>
-    </section>
+      </section>
+    </div>
   </main>
 
   <footer class="site-footer">
